@@ -1,0 +1,18 @@
+{
+  "name": "nodejs-mini-blog",
+  "version": "1.0.0",
+  "description": "- Installer Express\r - Séparer la logique dans des modules\r - Ajouter Nodemon pour le reload auto\r - Répondre du JSON",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "morgan": "^1.10.1",
+    "nodemon": "^3.1.11"
+  }
+}
