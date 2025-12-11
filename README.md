@@ -1,22 +1,17 @@
-# Step 01 – Revue ES6+
+# Step 02 – Node.js from scratch
 
 ## Objectifs
-- Maîtriser let/const, flèches, destructuring, modules, async/await
-- Valider avec 5 mini-exercices
+- Utiliser les modules natifs : `fs`, `path`, `http`
+- Comprendre l’event loop
+- Créer un serveur HTTP **sans Express**
 
 ## Todo
-- [ ] Lire résumé ES6 (ci-dessous)
-- [ ] Faire les 5 exercices dans `exos/step01.js`
-- [ ] Lancer `node exos/step01.js` → doit afficher « ✓ All tests passed »
+- [ ] Lire `src/readFile.js` et le lancer
+- [ ] Lire `src/eventLoop.js` et observer l’ordre d’affichage
+- [ ] Lancer `src/server.js` et ouvrir http://localhost:3000
+- [ ] Modifier le serveur pour répondre `/about` avec du HTML
+- [ ] Pousser sur GitHub
 
-## Résumé rapide
-| Feature | Avant | ES6+ |
-|---------|-------|------|
-| Variable | `var` | `let` / `const` |
-| Fonction | `function(){}` | `() => {}` |
-| String | concat | `` `Hello ${name}` `` |
-| Objets | `const x = obj.a` | `const {a} = obj` |
-| Async | callbacks | `async` / `await` |
-
-## Liens
-- [MDN – ES6](https://developer.mozilla.org/fr/docs/Web/JavaScript/Language_Resources)
+## Rappels
+- `node src/nomFichier.js`
+- Pas de `npm install` ici : tout est natif
